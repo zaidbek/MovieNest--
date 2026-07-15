@@ -1,0 +1,140 @@
+[
+  {
+    "userId": "036934c3-6ffe-4f86-819a-10536e631d47",
+    "movieId": "7",
+    "movieType": "movie",
+    "genres": [
+      "Фантастика",
+      "Приключения"
+    ],
+    "durationSeconds": 7200,
+    "watchedSeconds": 15.027999999999999,
+    "percent": 0.2,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "0d519f38-3dc3-49df-b8d8-4bba059fa946",
+    "lastHeartbeatAtMs": 1784131627600,
+    "startedAt": "2026-07-15T16:06:52.572Z",
+    "updatedAt": "2026-07-15T16:07:07.601Z"
+  },
+  {
+    "userId": "036934c3-6ffe-4f86-819a-10536e631d47",
+    "movieId": "1",
+    "movieType": "movie",
+    "genres": [
+      "Фантастика",
+      "Драма"
+    ],
+    "durationSeconds": 7200,
+    "watchedSeconds": 5.062,
+    "percent": 0.1,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "c67e4707-eea9-41fb-82cb-8694c17a1b19",
+    "lastHeartbeatAtMs": 1784131685799,
+    "startedAt": "2026-07-15T16:07:56.280Z",
+    "updatedAt": "2026-07-15T16:08:05.800Z"
+  },
+  {
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "movieId": "117",
+    "movieType": "dorama",
+    "genres": [
+      "Дорама",
+      "Фэнтези",
+      "Романтика"
+    ],
+    "durationSeconds": 3300,
+    "watchedSeconds": 20.027,
+    "percent": 0.6,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "1431f44f-e69c-43e1-b9c4-bb1f84763193",
+    "lastHeartbeatAtMs": 1784152382741,
+    "startedAt": "2026-07-15T21:42:04.245Z",
+    "updatedAt": "2026-07-15T21:53:02.742Z"
+  },
+  {
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "movieId": "118",
+    "movieType": "dorama",
+    "genres": [
+      "Дорама",
+      "Криминал",
+      "Комедия"
+    ],
+    "durationSeconds": 3300,
+    "watchedSeconds": 10,
+    "percent": 0.3,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "df68e6e8-80bb-4e4b-8338-3c225cd0cc07",
+    "lastHeartbeatAtMs": 1784153062575,
+    "startedAt": "2026-07-15T22:04:12.535Z",
+    "updatedAt": "2026-07-15T22:04:22.575Z"
+  },
+  {
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "movieId": "119",
+    "movieType": "dorama",
+    "genres": [
+      "Дорама",
+      "Романтика",
+      "Драма"
+    ],
+    "durationSeconds": 3300,
+    "watchedSeconds": 10,
+    "percent": 0.3,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "5b7c614b-be83-4862-8e74-8c8e898ec4f3",
+    "lastHeartbeatAtMs": 1784153708020,
+    "startedAt": "2026-07-15T22:14:52.983Z",
+    "updatedAt": "2026-07-15T22:15:08.021Z"
+  },
+  {
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "movieId": "120",
+    "movieType": "dorama",
+    "genres": [
+      "Дорама",
+      "Триллер",
+      "Романтика"
+    ],
+    "durationSeconds": 3300,
+    "watchedSeconds": 19.992,
+    "percent": 0.6,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "e30867a1-3294-41ec-a26d-dc0486c4724c",
+    "lastHeartbeatAtMs": 1784154518193,
+    "startedAt": "2026-07-15T22:23:28.892Z",
+    "updatedAt": "2026-07-15T22:28:38.194Z"
+  },
+  {
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "movieId": "121",
+    "movieType": "dorama",
+    "genres": [
+      "Дорама",
+      "Романтика",
+      "Драма"
+    ],
+    "durationSeconds": 3300,
+    "watchedSeconds": 0,
+    "percent": 0,
+    "milestonesReached": [],
+    "completed": false,
+    "completedAt": null,
+    "sessionId": "bd6f7c15-06ad-4a82-84aa-b2666b166d7d",
+    "lastHeartbeatAtMs": 1784154816805,
+    "startedAt": "2026-07-15T22:33:36.805Z",
+    "updatedAt": "2026-07-15T22:33:36.805Z"
+  }
+]

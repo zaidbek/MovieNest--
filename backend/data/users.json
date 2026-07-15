@@ -1,0 +1,42 @@
+[
+  {
+    "role": "superadmin",
+    "xp": 0,
+    "favorites": [
+      "117"
+    ],
+    "referrals": 0,
+    "referralCode": "4eec7e55",
+    "referredBy": null,
+    "loginStreak": 1,
+    "lastLoginAt": "2026-07-15T22:33:52.820Z",
+    "lastLoginDate": "2026-07-15",
+    "id": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "email": "makhatovzqid@gmail.com",
+    "passwordHash": "$2a$12$mce8QEkYDENrxjlR8plSw.OVAZOaTZYChk9QQJh50Wu7Jv1Q3sx5.",
+    "avatarSeed": "e1aadbe6",
+    "createdAt": "2026-07-15T16:04:41.213Z",
+    "failedLoginAttempts": 0,
+    "lockUntil": null
+  },
+  {
+    "role": "user",
+    "xp": 20,
+    "favorites": [
+      "1"
+    ],
+    "referrals": 0,
+    "referralCode": "036934c3",
+    "referredBy": null,
+    "loginStreak": 1,
+    "lastLoginAt": "2026-07-15T16:06:07.499Z",
+    "lastLoginDate": "2026-07-15",
+    "id": "036934c3-6ffe-4f86-819a-10536e631d47",
+    "email": "zaidmahhatov@gmail.com",
+    "passwordHash": "$2a$12$cwJV/dxGsC7N1zEGhbR8.OlyMeY3FwXcjN3iA1cSn5Yhti0QuQoxu",
+    "avatarSeed": "13e5db7f",
+    "createdAt": "2026-07-15T16:06:07.492Z",
+    "failedLoginAttempts": 0,
+    "lockUntil": null
+  }
+]

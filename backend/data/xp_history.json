@@ -1,0 +1,30 @@
+[
+  {
+    "id": "44835263-3e86-4ddc-83a6-e5d2fc8fb809",
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "amount": 20,
+    "reason": "daily_login",
+    "createdAt": "2026-07-15T16:04:41.261Z"
+  },
+  {
+    "id": "7e23568c-dd99-4a8e-b8f6-79e0fbfa39db",
+    "userId": "036934c3-6ffe-4f86-819a-10536e631d47",
+    "amount": 20,
+    "reason": "daily_login",
+    "createdAt": "2026-07-15T16:06:07.516Z"
+  },
+  {
+    "id": "1de36afc-42d9-4057-8621-e28efdb733cc",
+    "userId": "036934c3-6ffe-4f86-819a-10536e631d47",
+    "amount": 300,
+    "reason": "challenge:add_favorite",
+    "createdAt": "2026-07-15T16:08:00.718Z"
+  },
+  {
+    "id": "27d6e3f3-015b-46ea-a7da-0ff282a54c63",
+    "userId": "4eec7e55-96fe-4bde-8e29-398c909dacd7",
+    "amount": 300,
+    "reason": "challenge:add_favorite",
+    "createdAt": "2026-07-15T21:42:08.441Z"
+  }
+]
